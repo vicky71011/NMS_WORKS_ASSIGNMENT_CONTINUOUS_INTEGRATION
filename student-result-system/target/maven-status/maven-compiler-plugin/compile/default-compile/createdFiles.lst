@@ -1,0 +1,6 @@
+com\studentresult\model\Student.class
+com\studentresult\repository\StudentRepository.class
+com\studentresult\StudentResultSystemApplication.class
+com\studentresult\controller\StudentApiController.class
+com\studentresult\service\StudentService.class
+com\studentresult\controller\StudentController.class
